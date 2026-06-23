@@ -271,7 +271,7 @@ void operaciones (int **M, int tamano)
 
             vertablero(M, tamano);
         }
-        if(n == 3)
+        if(n == 3)//Esto te finaliza el juego
         {
             printf("Has escogido cerrar el juego. Cerrando ... \n");
             return 0;
